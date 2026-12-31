@@ -3,7 +3,7 @@ function distance(a, b) {
   if (a.length !== 10 || b.length !== 10) {
     throw new Error("Chaque signature doit contenir 10 nombres.");
   }
-
+  
   // Calcul de la distance euclidienne
   let somme = 0;
 
