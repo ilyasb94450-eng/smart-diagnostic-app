@@ -1,7 +1,3 @@
-
-// À compléter avec une IA générative, selon les étapes du sujet.
-// v = [niveau normalisé, fréquence dominante normalisée, 8 fractions d'énergie].
-
 function distance(a, b) {
   // Vérification des dimensions
   if (a.length !== 10 || b.length !== 10) {
